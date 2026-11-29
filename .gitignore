@@ -97,6 +97,14 @@ NuGet.Config
 
 # Local/generated workspace artifacts
 .run/
+
+# Local development assistant workspace
+.opencode/
+.devin/
+.codex/
+.claude/
+.cursor/
+.windsurf/
 .codex_spreadsheet/
 docx_work/
 
